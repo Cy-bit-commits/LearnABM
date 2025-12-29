@@ -14,6 +14,8 @@ export const COLORS = {
   border: '#E5E7EB',     
   tableHeader: '#C8E6C9', 
   inputBg: '#FFFFFF',
+  white: '#FFFFFF',
+  text: '#1F2937',
 };
 
 export const SIZES = {
