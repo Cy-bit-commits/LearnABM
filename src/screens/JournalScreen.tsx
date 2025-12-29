@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, FlatList, TextInput, TouchableOpacity, Keyboard
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useWorksheet } from '../Store';
 import { NavigationProp } from '@react-navigation/native';
-import { RootStackParamList } from '../Types';
+import { RootStackParamList } from '../../App';
 import { COLORS } from '../constants/Theme';
 import { JournalRow } from '../Types';
 import { CHART_OF_ACCOUNTS } from '../data/ChartOfAccounts';

@@ -6,13 +6,22 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { WorksheetProvider, useWorksheet } from './src/Store';
 import { COLORS } from './src/constants/Theme';
 import { DrawerProvider, BurgerIcon } from './src/components/CustomDrawer';
-import { RootStackParamList } from './src/Types';
 
 import { JournalScreenFixed } from './src/screens/JournalScreen'; 
 import { LedgerScreen } from './src/screens/LedgerScreen';
 import { PreviousWorksScreen } from './src/screens/PreviousWorksScreen';
 import { LearningDetailScreen } from './src/screens/LearningDetailScreen';
 import { LearningMaterialsScreen } from './src/screens/LearningMaterialsScreen';
+
+export type RootStackParamList = {
+  Welcome: undefined;
+  Menu: undefined;
+  Journal: undefined;
+  Ledger: undefined;
+  PreviousWorks: undefined;
+  LearningDetail: { topicId: string };
+  LearningMaterials: undefined;
+};
 
 type StackNavigation = NavigationProp<RootStackParamList>;
 
